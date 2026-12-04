@@ -6,16 +6,16 @@
         <description>Grand Central release feed</description>
         <language>en</language>
         <item>
-            <title>Version 0.12.0</title>
-            <pubDate>Wed, 19 Aug 2026 15:46:49 -0700</pubDate>
-            <sparkle:version>202608191539</sparkle:version>
-            <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+            <title>Version 0.14.0</title>
+            <pubDate>Thu, 03 Dec 2026 20:39:39 -0500</pubDate>
+            <sparkle:version>202612032030</sparkle:version>
+            <sparkle:shortVersionString>0.14.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure
-                url="https://github.com/tomsuharto-git/grand-central-releases/releases/download/v0.12.0/GrandCentral.dmg"
+                url="https://github.com/tomsuharto-git/grand-central-releases/releases/download/v0.14.0/GrandCentral-Release-0.14.0.dmg"
                 type="application/octet-stream"
-                sparkle:edSignature="WZaaP3uhcu9ly2RQ10udMmImmLk1ksmkP6DbEaCqmXPXQn73HE0rE8PYkvfsxC2YqIHO59RmuOEDWiChLsWHBw=="
-                length="466773364"
+                sparkle:edSignature="QErdIN8XTvceKi7EemfyNH3kUkfTnoaksq/X4IYk1RUt6s8jlIYH9cYtkNNw283vIoM4LFWjnHuDNQxW1XXMCg=="
+                length="483794709"
             />
         </item>
     </channel>
